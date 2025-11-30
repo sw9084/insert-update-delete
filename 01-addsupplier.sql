@@ -1,0 +1,2 @@
+insert into suppliers (companyName, contactName, address, contactTitle, city, country, phone)
+values ('Bethlehem Coffe supply', 'Bethlehem','Owner', '1234 South Dallas', 'Dallas', 'USA', '469-657-8976');
